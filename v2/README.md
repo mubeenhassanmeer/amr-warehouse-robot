@@ -107,5 +107,5 @@ Faults these checks found, now fixed:
 
 ## Next
 
-- Digital twin (MuJoCo) with the 50 Ah battery and the new sensor positions: tests and a demo of all controls, in version 3
+- Done in [version 3](../v3/README.md): digital twin (MuJoCo) with the 50 Ah battery and the new sensor positions, tests and a demo of all controls
 - Order parts, build, and measure on the bench

@@ -4,9 +4,19 @@
 
 A rail-guided shuttle that drives in X and Y, lifts a 100 kg pallet off its rack cell, carries it under the other pallets and sets it down anywhere in the grid. Designed, simulated and checked in SolidWorks before a single part is cut.
 
-**Status:** Version 2 (rev 10, Dec 2026): two complete shuttle models, down to every screw and wire · build phase next
+**Status:** Version 3 (Dec 2026): two complete shuttle models, down to every screw and wire, and a tested digital twin · build phase next
 **Role:** Team Lead: mechanical design, electronics architecture, simulation, sourcing
 **Funded by:** Creative Group of Companies · also my Final Year Project (BS Robotics & Intelligent Systems, UCP)
+
+---
+
+## Version 3: the digital twin
+
+The real controller program drives a physics model of shuttle 2 in its rack. Every control is shown in the first film, and 23 faults are tried in the second. 45 of 45 system tests pass.
+
+![Moving a pallet in the twin](v3/media/controls.gif)
+
+[Film: all controls](v3/media/controls.mp4) · [Film: all 23 faults](v3/media/faults.mp4) · **[All details, pictures and test results of version 3](v3/README.md)**
 
 ---
 
@@ -74,7 +84,7 @@ SolidWorks (assembly, Motion Analysis, FEA, API automation) · Python · STM32G4
 - [x] Concept, CAD, motion study, interference checks
 - [x] FEA, tipping and fatigue analysis, design fixes (rev 8.1 → 9.0)
 - [x] Version 2: two complete build models with full wiring, 50 Ah battery, carrier board
-- [ ] Digital twin tests and control demo (version 3)
+- [x] Version 3: digital twin tests and control demo
 - [ ] Supplier quotes
 - [ ] Fabrication and assembly
 - [ ] Bench tests: screw fatigue run, jam current limit, braking
