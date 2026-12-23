@@ -4,13 +4,26 @@
 
 A rail-guided shuttle that drives in X and Y, lifts a 100 kg pallet off its rack cell, carries it under the other pallets and sets it down anywhere in the grid. Designed, simulated and checked in SolidWorks before a single part is cut.
 
-**Status:** Design and simulation complete (rev 9.0, Dec 2026) · build phase next
+**Status:** Version 2 (rev 10, Dec 2026): two complete shuttle models, down to every screw and wire · build phase next
 **Role:** Team Lead: mechanical design, electronics architecture, simulation, sourcing
 **Funded by:** Creative Group of Companies · also my Final Year Project (BS Robotics & Intelligent Systems, UCP)
 
 ---
 
-## See it move
+## Version 2: two complete shuttles
+
+Same shuttle, two ways to lift: **gears** (shuttle 1) and **belts** (shuttle 2). Every screw, nut, connector and wire is modelled and checked for clashes in SolidWorks.
+
+| Shuttle 1: gear lift | Shuttle 2: belt lift |
+|---|---|
+| ![Shuttle 1 motion study](v2/media/motion_shuttle1.gif) | ![Shuttle 2 motion study](v2/media/motion_shuttle2.gif) |
+| [Video](v2/media/motion_shuttle1.mp4) | [Video](v2/media/motion_shuttle2.mp4) |
+
+**[All details, pictures and checks of version 2](v2/README.md)**
+
+---
+
+## Version 1 (rev 9.0): see it move
 
 **Grid transfer, cell (1,1) to cell (3,3)** — the shuttle drives under stored pallets, changes direction and delivers to the far corner:
 
@@ -35,7 +48,7 @@ Pallet racks waste space on forklift aisles. A 4-way shuttle removes the aisles:
 
 ![block diagram](media/block_diagram.png)
 
-## Key specs
+## Key specs (version 1)
 | Item | Value |
 |---|---|
 | Payload | 100 kg (design load ×1.5) |
@@ -60,7 +73,9 @@ SolidWorks (assembly, Motion Analysis, FEA, API automation) · Python · STM32G4
 ## Roadmap
 - [x] Concept, CAD, motion study, interference checks
 - [x] FEA, tipping and fatigue analysis, design fixes (rev 8.1 → 9.0)
-- [ ] Supplier quotes and BOM update
+- [x] Version 2: two complete build models with full wiring, 50 Ah battery, carrier board
+- [ ] Digital twin tests and control demo (version 3)
+- [ ] Supplier quotes
 - [ ] Fabrication and assembly
 - [ ] Bench tests: screw fatigue run, jam current limit, braking
 - [ ] Firmware and warehouse-server integration
