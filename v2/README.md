@@ -1,5 +1,7 @@
 # Version 2: two complete shuttles (design rev 10, December 2026)
 
+[All versions](../README.md) · [Version 3](../v3/README.md) · **Version 2** · [Version 1](../v1/README.md)
+
 Version 2 is the full build model. Every screw, nut, washer, connector and wire is in it, so the CAD matches what will be assembled on the bench. It covers **two shuttles that differ only in how they lift**, so both mechanisms can be built and compared.
 
 | Shuttle 1: gear lift | Shuttle 2: belt lift |

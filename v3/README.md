@@ -1,5 +1,7 @@
 # Version 3: the digital twin (December 2026)
 
+[All versions](../README.md) · **Version 3** · [Version 2](../v2/README.md) · [Version 1](../v1/README.md)
+
 Version 3 is a working simulation of **shuttle 2 (belt lift)** in its rack. The real controller program is compiled for its processor and runs inside the simulation. It reads simulated sensors, talks to simulated motor drivers over a simulated RS-485 bus, and moves a physics model (MuJoCo) of the shuttle, rack and pallets.
 
 **Updated 25 December 2026:** the twin now wears the real SolidWorks parts of version 2 and runs the complete circuit, wire by wire.
