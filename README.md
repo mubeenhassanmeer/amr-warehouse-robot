@@ -4,9 +4,9 @@
 
 A rail-guided shuttle that drives in X and Y, lifts a 100 kg pallet off its rack cell, carries it under the other pallets and sets it down anywhere in the grid. Designed, simulated and checked in SolidWorks before a single part is cut.
 
-**Status:** design, simulation and digital twin complete (December 2026) · build phase next
-**Role:** Team Lead: mechanical design, electronics architecture, simulation, sourcing
-**Funded by:** Creative Group of Companies · also my Final Year Project (BS Robotics & Intelligent Systems, UCP)
+- **Status:** design, simulation and digital twin complete (December 2026) · build phase next
+- **Role:** Team Lead: mechanical design, electronics architecture, simulation, sourcing
+- **Funded by:** Creative Group of Companies · also my Final Year Project (BS Robotics & Intelligent Systems, UCP)
 
 ---
 
