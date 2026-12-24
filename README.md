@@ -12,11 +12,11 @@ A rail-guided shuttle that drives in X and Y, lifts a 100 kg pallet off its rack
 
 ## Version 3: the digital twin
 
-The real controller program drives a physics model of shuttle 2 in its rack. Every control is shown in the first film, and 23 faults are tried in the second. 45 of 45 system tests pass.
+The real controller program drives a physics model of shuttle 2 in its rack. The twin wears the real SolidWorks parts and runs the complete circuit: 116 components and 343 wires. Every control and 26 faults are shown on film. 45 of 45 system tests pass.
 
-![Moving a pallet in the twin](v3/media/controls.gif)
+![Inside the shuttle while it picks up a pallet](v3/media/inside.gif)
 
-[Film: all controls](v3/media/controls.mp4) · [Film: all 23 faults](v3/media/faults.mp4) · **[All details, pictures and test results of version 3](v3/README.md)**
+[Film: inside, with live electrical values](v3/media/inside.mp4) · [Film: all controls](v3/media/controls.mp4) · [Film: all 26 faults](v3/media/faults.mp4) · **[All details, pictures and test results of version 3](v3/README.md)**
 
 ---
 
