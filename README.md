@@ -21,7 +21,7 @@ Latest first. Click a picture to open it.
 <h3><a href="v3/README.md">Version 3: the digital twin</a></h3>
 <p><i>25 December 2026 · latest</i></p>
 <p>The real controller program drives a physics model of the shuttle in its rack. It wears the real SolidWorks parts and runs the complete circuit of 116 components and 343 wires. 45 of 45 system tests pass.</p>
-<p><a href="v3/media/inside.mp4">Film: inside</a> · <a href="v3/media/controls.mp4">Film: all controls</a> · <a href="v3/media/faults.mp4">Film: 26 faults</a></p>
+<p><a href="v3/media/inside.mp4">Film: inside</a> · <a href="v3/media/controls.mp4">Film: all controls</a> · <a href="v3/media/faults.mp4">Film: 26 faults</a> · <a href="v3/data/README.md">Test data</a></p>
 <p><b><a href="v3/README.md">Open version 3 →</a></b></p>
 </td>
 </tr>

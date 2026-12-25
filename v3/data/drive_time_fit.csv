@@ -1,0 +1,9 @@
+axis,loaded,rack,n,extra_s,worst_misfit_s
+X,0,fenced,16,1.442,0.275
+X,0,open,24,1.456,0.232
+X,1,fenced,20,1.488,0.317
+X,1,open,39,1.421,0.313
+Y,0,fenced,7,1.508,0.261
+Y,0,open,10,1.269,0.053
+Y,1,fenced,10,1.487,0.266
+Y,1,open,19,1.315,0.253

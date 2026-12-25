@@ -1,0 +1,27 @@
+id,group,fault,what_the_shuttle_did,job,shuttle_noticed,needed_to_go_on
+1,in the way,Box 0.55 m ahead,"stopped, waited until the way was free","waits, then finishes",yes,"nothing: goes on by itself when the way is free, gives up after 30 s"
+2,in the way,Bumper pressed,"motor power cut, waited for the reset button",stops where it is and blocks the lane,yes,reset button
+3,mechanical,Platform belt broken,stopped: platform lift or its limit switch,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+4,mechanical,Carriage belt broken,stopped: carriage lift or its limit switch,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+5,mechanical,Platform guide seized,stopped: driver alarm,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+6,mechanical,Carriage guide seized,stopped: driver alarm,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+7,mechanical,Drive coupling 1 sheared (X),"not noticed, the other motor finished the job",finishes,no,nothing
+8,mechanical,Drive coupling 3 sheared (Y),"not noticed, the other motor finished the job",finishes,no,nothing
+9,electrical,Drive motor fuse blown,stopped: driver alarm,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+10,electrical,Main fuse blown,"motor power cut, no signal",stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+11,electrical,RS-485 cable cut,motor power cut: driver communication lost,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+12,electrical,Driver dead,stopped: driver communication lost,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+13,electrical,Motor Hall plug loose,stopped: driver alarm,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+14,electrical,5 V converter dead,"motor power cut, no signal",stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+15,electrical,24 V converter dead,motor power cut: driver alarm,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+16,electrical,Battery electronics (BMS) switch off,"motor power cut, no signal",stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+17,electrical,Wire of E-stop channel 1 off,"drove on for 1 s until the contactor cut the motor power, then driver alarm",stops where it is and blocks the lane,late: 1 s after the wire broke,"repair, clear fault, reset button"
+18,electrical,Contactor coil open,motor power cut: driver alarm,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+19,electrical,Controller software frozen,"watchdog restart, motor power cut, waited for reset",stops where it is and blocks the lane,yes,reset button
+20,sensor,Front distance sensor dead,stopped: distance sensor silent,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+21,sensor,Stop-flag sensor dead,stopped: stop flag not found,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+22,sensor,Encoder cable off,stopped: wheels or encoder not moving,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+23,sensor,Carriage limit wire broken,stopped: carriage lift or its limit switch,stops where it is and blocks the lane,yes,"repair, clear fault, reset button"
+24,sensor,Cell sensor dead,not noticed during this drive,finishes,no,nothing
+25,sensor,RFID reader dead,"finished the drive, reported that no tag was read",finishes,yes,nothing
+26,sensor,RFID tag dead,"finished the drive, reported that no tag was read",finishes,yes,nothing

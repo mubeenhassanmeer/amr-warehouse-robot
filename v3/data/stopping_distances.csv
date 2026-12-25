@@ -1,0 +1,13 @@
+carried_kg,rack,how,speed_mps,travel_mm,time_s
+0,open,stop command,0.4,37,0.15
+0,open,emergency stop button,0.4,28,0.13
+0,open,one emergency-stop channel broken,0.4,454,1.2
+0,fenced,stop command,0.45,45,0.17
+0,fenced,emergency stop button,0.45,36,0.15
+0,fenced,one emergency-stop channel broken,0.45,510,1.21
+121,open,stop command,0.4,39,0.18
+121,open,emergency stop button,0.4,31,0.16
+121,open,one emergency-stop channel broken,0.4,456,1.23
+121,fenced,stop command,0.45,48,0.2
+121,fenced,emergency stop button,0.45,39,0.18
+121,fenced,one emergency-stop channel broken,0.45,512,1.23

@@ -102,6 +102,8 @@ Still open, both found with the twin:
 
 ## Test results
 
+**Data to check or reuse:** [30 pallet moves timed phase by phase, stopping distances, all faults, the 45 tests and the comparison with hand calculations](data/README.md).
+
 **45 of 45 system tests pass.** They run the compiled controller program through normal jobs, faults and wrong inputs.
 
 | Test | Result |
